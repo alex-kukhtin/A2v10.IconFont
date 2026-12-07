@@ -1158,3 +1158,7 @@
 .ico-robot:before {
 	content: "\e971";
 }
+
+.ico-hr:before {
+	content: "\e972";
+}
