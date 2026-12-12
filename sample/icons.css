@@ -553,6 +553,10 @@
 	content: "\e987";
 }
 
+.ico-filter-list:before {
+	content: "\e97d";
+}
+
 .ico-folder:before {
 	content: "\e95b";
 	color: #dcb67a;
